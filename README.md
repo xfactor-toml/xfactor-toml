@@ -13,9 +13,9 @@ impl BillGates {
 }
 
 fn main() {
-  let bill_gate = BillGate;
+  let bill_gates = BillGates;
 
-  println!("Bill Gates - {}", bill_gate.said());
+  println!("Bill Gates - {}", bill_gates.said());
 }
 ```
 
